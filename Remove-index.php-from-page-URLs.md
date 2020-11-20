@@ -1,5 +1,3 @@
-# Clean URLs using Apache:
-
 **1) Check for Apache rewrite module**
 You'll need mod rewrite enabled. To see if you have it enabled, create a page info page and check the page output. Make sure you can see the 'mod_rewrite' listed under the apache2handler section
 
